@@ -151,3 +151,5 @@ body .forest-introduction{grid-template-columns:1fr;gap:20px;padding-top:26px}
 .portrait-photo{max-width:260px;margin:0}
 body .field-photo img{min-height:150px;aspect-ratio:auto}
 }
+
+body .identity .discipline{color:#c5d4cb;font-size:1rem}
